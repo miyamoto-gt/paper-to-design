@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# データと学習結果
+data/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+wandb/
+
+# OS
+.DS_Store
